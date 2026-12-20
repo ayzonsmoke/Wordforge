@@ -8,6 +8,7 @@ const db = new DatabaseSync(
   process.env.WORDFORGE_DB || path.join(__dirname, "scores.sqlite"),
 );
 const assets = {
+  "favicon.svg": "image/svg+xml",
   "banner.webp": "image/webp",
   "small.webp": "image/webp",
   "index.html": "text/html",
@@ -204,3 +205,4 @@ if (require.main === module)
       ),
   );
 module.exports = server;
+
