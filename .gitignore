@@ -1,0 +1,3 @@
+node_modules/
+scores.sqlite*
+leaderboard/worker.mjs

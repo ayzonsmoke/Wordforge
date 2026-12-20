@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wordforge · A pixel-art word roguelike</title>
+    <meta
+      name="description"
+      content="Forge five-letter words, collect 42 relics and battle five bosses. Play Endless, Adventure or today's global challenge."
+    />
+    <meta
+      property="og:image"
+      content="https://ayzonsmoke.github.io/Wordforge/banner.webp"
+    />
+    <meta property="og:title" content="Wordforge" />
+    <meta property="og:url" content="https://ayzonsmoke.github.io/Wordforge/" />
+    <meta name="theme-color" content="#101025" />
+    <link
+      rel="preload"
+      href="title.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="shine.css" />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <canvas aria-hidden="true" id="weather"></canvas>
+    <header>
+      <button class="logo" aria-label="Wordforge main menu" data-do="home">
+        <span id="anvil"></span>Word<span>forge</span>
+      </button>
+      <nav>
+        <button data-do="shop"><i data-icon="hammer"></i>Forge</button
+        ><button data-do="collection">
+          <i data-icon="book-open"></i>Collection</button
+        ><button data-do="quests"><i data-icon="check"></i>Quests</button
+        ><button data-do="rank"><i data-icon="trophy"></i>Leaderboard</button>
+      </nav>
+      <div class="right">
+        <button data-do="shop" id="coins"></button
+        ><button aria-label="How to play" data-do="help">
+          <i data-icon="circle-help"></i></button
+        ><button aria-label="Settings" data-do="settings">
+          <i data-icon="settings"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="mode">
+        <button data-do="endless"><i data-icon="infinity"></i>Endless</button
+        ><button data-do="adventure"><i data-icon="map"></i>Adventure</button
+        ><button data-do="daily"><i data-icon="calendar-days"></i>Daily</button>
+      </section>
+      <div id="heading"></div>
+      <div id="arena">
+        <aside id="stats"></aside>
+        <div id="board"></div>
+        <aside id="spells"></aside>
+      </div>
+      <div id="keyboard"></div>
+    </main>
+    <div role="status" id="toast"></div>
+    <dialog>
+      <button aria-label="Close" data-do="close" id="close">
+        <i data-icon="x"></i>
+      </button>
+      <div id="content"></div>
+    </dialog>
+    <script src="data.js"></script>
+    <script src="engine.js"></script>
+    <script src="art.js"></script>
+    <script src="fx.js"></script>
+    <script src="panels.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
